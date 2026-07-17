@@ -35,7 +35,7 @@ public:
 
         end = std::chrono::system_clock::now();
         std::chrono::duration<double> elapsed_seconds = end - start;
-        std::cout << elapsed_seconds.count() << ",";
+        std::cerr << "stage 1 finished in " << elapsed_seconds.count() << "s" << std::endl;
         start = std::chrono::system_clock::now();
 
         // 4-Cycle counting
@@ -52,7 +52,7 @@ public:
 
         end = std::chrono::system_clock::now();
         elapsed_seconds = end - start;
-        std::cout << elapsed_seconds.count() << ",";
+        std::cerr << "stage 2 finished in " << elapsed_seconds.count() << "s" << std::endl;
         start = std::chrono::system_clock::now();
 
         // Orbit counting
@@ -95,7 +95,7 @@ public:
 
         end = std::chrono::system_clock::now();
         elapsed_seconds = end - start;
-        std::cout << elapsed_seconds.count() << ","; // continue row for write time
+        std::cerr << "stage 3 finished in " << elapsed_seconds.count() << "s" << std::endl;
 
         free(tri);
         if (C4_seq) free(C4_seq);
